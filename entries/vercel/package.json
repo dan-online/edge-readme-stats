@@ -5,8 +5,8 @@
 		"@edge-readme-stats/core": "workspace:^"
 	},
 	"devDependencies": {
-		"@types/node": "^25.9.9",
+		"@types/node": "^25.9.12",
 		"typescript": "^7.0.2",
-		"vercel": "^64.5.0"
+		"vercel": "^64.7.0"
 	}
 }
